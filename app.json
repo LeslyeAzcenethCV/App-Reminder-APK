@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "MediReminder",
+    "slug": "medireminder-final-unidades-2-5",
+    "version": "3.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFFBFE"
+    },
+    "android": {
+      "package": "com.medireminder.final.unidades"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d3e98d49-e381-4075-a2a1-13a40a3e5553"
+      }
+    }
+  }
+}

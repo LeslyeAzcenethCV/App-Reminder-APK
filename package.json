@@ -1,0 +1,25 @@
+{
+  "name": "medireminder-final-unidades-2-5",
+  "version": "3.2.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "start-clear": "expo start -c",
+    "web": "expo start --web",
+    "android": "expo start --android"
+  },
+  "dependencies": {
+    "expo": "^56.0.9",
+    "expo-image-picker": "latest",
+    "expo-notifications": "latest",
+    "expo-sqlite": "latest",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native": "0.85.0",
+    "react-native-web": "0.21.0",
+    "expo-print": "latest",
+    "expo-sharing": "latest"
+  },
+  "devDependencies": {}
+}
